@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #161b22;
+    border-bottom: 1px solid #30363d;
+    padding: 20px 40px;
+}
+
+header h1 {
+    color: #58a6ff;
+    font-size: 24px;
+}
+
+.subtitle {
+    color: #8b949e;
+    font-size: 14px;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.btn {
+    padding: 8px 16px;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: #238636;
+    color: white;
+    border-color: #238636;
+}
+
+.btn-primary:hover {
+    background-color: #2ea043;
+}
+
+.btn-secondary {
+    background-color: #21262d;
+    color: #c9d1d9;
+}
+
+.btn-danger {
+    background-color: #da3633;
+    color: white;
+    border-color: #da3633;
+}
+
+select {
+    background-color: #21262d;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.bug-form {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.bug-form h2 {
+    margin-bottom: 16px;
+    color: #c9d1d9;
+}
+
+.bug-form label {
+    display: block;
+    margin-bottom: 4px;
+    margin-top: 12px;
+    color: #8b949e;
+    font-size: 14px;
+}
+
+.bug-form input,
+.bug-form textarea,
+.bug-form select {
+    width: 100%;
+    padding: 8px 12px;
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    color: #c9d1d9;
+    font-size: 14px;
+}
+
+.bug-form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.hidden {
+    display: none;
+}
+
+.bug-list h2 {
+    margin-bottom: 16px;
+    color: #c9d1d9;
+}
+
+.bug-card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.bug-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.bug-card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #58a6ff;
+}
+
+.severity-badge {
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.severity-low { background-color: #1f6feb22; color: #58a6ff; }
+.severity-medium { background-color: #d29922aa; color: #0d1117; }
+.severity-high { background-color: #da363322; color: #f85149; }
+.severity-critical { background-color: #da3633; color: white; }
+
+.bug-card-description {
+    color: #8b949e;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.bug-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #8b949e;
+}
+
+.status-select {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.bug-card-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #8b949e;
+}
+
+.empty-state p {
+    font-size: 16px;
+}

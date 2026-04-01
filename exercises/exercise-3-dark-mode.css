@@ -1,0 +1,146 @@
+/* =============================================================
+   EXERCISE 3: "Add Dark/Light Mode Toggle" - feature/dark-mode
+   =============================================================
+   A developer submitted this PR with the title:
+     "feat: add dark/light mode toggle with system preference detection"
+
+   YOUR TASK: Review this CSS. This is a CLEAN change.
+              Practice identifying what makes a good PR.
+
+   HINT: This one is well-written. Your review should approve it.
+         But still look through it carefully - that's the job!
+   ============================================================= */
+
+/* --- START OF PR CHANGES --- */
+
+/* Light mode theme variables */
+[data-theme="light"] {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f6f8fa;
+    --bg-tertiary: #e1e4e8;
+    --text-primary: #24292e;
+    --text-secondary: #586069;
+    --text-link: #0366d6;
+    --border-color: #e1e4e8;
+    --btn-primary-bg: #2ea44f;
+    --btn-primary-hover: #2c974b;
+    --btn-secondary-bg: #fafbfc;
+    --btn-danger-bg: #cb2431;
+    --severity-low-bg: #0366d622;
+    --severity-low-text: #0366d6;
+    --severity-medium-bg: #d2992233;
+    --severity-medium-text: #735c0f;
+    --severity-high-bg: #cb243122;
+    --severity-high-text: #cb2431;
+    --severity-critical-bg: #cb2431;
+    --severity-critical-text: #ffffff;
+    --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Dark mode (default - matches existing styles) */
+[data-theme="dark"] {
+    --bg-primary: #0d1117;
+    --bg-secondary: #161b22;
+    --bg-tertiary: #21262d;
+    --text-primary: #c9d1d9;
+    --text-secondary: #8b949e;
+    --text-link: #58a6ff;
+    --border-color: #30363d;
+    --btn-primary-bg: #238636;
+    --btn-primary-hover: #2ea043;
+    --btn-secondary-bg: #21262d;
+    --btn-danger-bg: #da3633;
+    --severity-low-bg: #1f6feb22;
+    --severity-low-text: #58a6ff;
+    --severity-medium-bg: #d29922aa;
+    --severity-medium-text: #0d1117;
+    --severity-high-bg: #da363322;
+    --severity-high-text: #f85149;
+    --severity-critical-bg: #da3633;
+    --severity-critical-text: #ffffff;
+    --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Theme toggle button */
+.theme-toggle {
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    color: var(--text-primary);
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.theme-toggle:hover {
+    background: var(--border-color);
+}
+
+.theme-toggle-icon {
+    font-size: 16px;
+}
+
+/* Apply theme variables to existing elements */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+header {
+    background-color: var(--bg-secondary);
+    border-bottom-color: var(--border-color);
+}
+
+header h1 {
+    color: var(--text-link);
+}
+
+.subtitle {
+    color: var(--text-secondary);
+}
+
+.bug-card {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+    box-shadow: var(--card-shadow);
+}
+
+.bug-card-title {
+    color: var(--text-link);
+}
+
+.bug-card-description {
+    color: var(--text-secondary);
+}
+
+.bug-form {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+.bug-form input,
+.bug-form textarea,
+.bug-form select {
+    background-color: var(--bg-primary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+/* Smooth transition between themes */
+body,
+header,
+.bug-card,
+.bug-form,
+.bug-form input,
+.bug-form textarea,
+.bug-form select,
+.btn,
+select {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* --- END OF PR CHANGES --- */

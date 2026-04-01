@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BugBoard - QA Issue Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>BugBoard</h1>
+        <p class="subtitle">QA Issue Tracker</p>
+    </header>
+
+    <main>
+        <section class="controls">
+            <button id="addBugBtn" class="btn btn-primary">+ Report Bug</button>
+            <select id="filterStatus">
+                <option value="all">All Statuses</option>
+                <option value="open">Open</option>
+                <option value="in-progress">In Progress</option>
+                <option value="resolved">Resolved</option>
+            </select>
+        </section>
+
+        <section id="bugForm" class="bug-form hidden">
+            <h2>Report a Bug</h2>
+            <form id="newBugForm">
+                <label for="bugTitle">Title</label>
+                <input type="text" id="bugTitle" placeholder="Short description of the bug" required>
+
+                <label for="bugDescription">Description</label>
+                <textarea id="bugDescription" placeholder="Steps to reproduce, expected vs actual behavior" required></textarea>
+
+                <label for="bugSeverity">Severity</label>
+                <select id="bugSeverity">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                    <option value="critical">Critical</option>
+                </select>
+
+                <label for="bugAssignee">Assign To</label>
+                <input type="text" id="bugAssignee" placeholder="Developer name">
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Submit Bug</button>
+                    <button type="button" id="cancelBtn" class="btn btn-secondary">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="bug-list">
+            <h2>Reported Bugs</h2>
+            <div id="bugContainer"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
